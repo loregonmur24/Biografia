@@ -1,0 +1,145 @@
+/* misestilos.css - Estilos para mi biografía */
+
+/* Estilos generales */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    color: #333;
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 20px;
+    background-color: #f9f9f9;
+}
+
+/* Contenedor para centrar títulos */
+.centrar {
+    text-align: center;
+    margin-bottom: 30px;
+    padding: 20px;
+    background: linear-gradient(135deg, #4A90E2, #2c3e50);
+    color: white;
+    border-radius: 10px;
+}
+
+/* Títulos */
+h1 {
+    font-size: 2.5em;
+    margin-bottom: 10px;
+}
+
+h2 {
+    font-size: 1.8em;
+    font-weight: 300;
+    margin-bottom: 5px;
+}
+
+#subtitulos {
+    font-size: 1em;
+    font-style: italic;
+    color: #e0e0e0;
+    margin-top: 10px;
+}
+
+/* Contenedor principal con foto y texto */
+.contenedor-principal {
+    display: flex;
+    gap: 30px;
+    align-items: flex-start;
+    margin: 30px 0;
+    padding: 25px;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+/* Mi foto de perfil */
+.foto {
+    border-radius: 10px;
+    border: 3px solid #4A90E2;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+    min-width: 300px;
+    height: auto;
+}
+
+/* Texto de descripción */
+.texto-descripcion {
+    flex: 1;
+}
+
+.texto-descripcion p {
+    margin-bottom: 20px;
+    text-align: justify;
+}
+
+/* Sección de descripción de estética */
+.seccion-descripcion {
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    margin: 20px 0;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.texto-negro {
+    font-weight: bold;
+    color: #2c3e50;
+}
+
+/* Comentarios dentro del texto */
+strong {
+    color: #4A90E2;
+    font-size: 0.9em;
+    display: block;
+    margin-bottom: 5px;
+    background: #f0f7ff;
+    padding: 5px 10px;
+    border-radius: 5px;
+    border-left: 4px solid #4A90E2;
+}
+
+/* Menú de navegación */
+.menu {
+    text-align: center;
+    margin-top: 40px;
+    padding: 20px;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.menu a {
+    display: inline-block;
+    margin: 10px 20px;
+    padding: 12px 25px;
+    background: #4A90E2;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: all 0.3s ease;
+}
+
+.menu a:hover {
+    background: #2c3e50;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 10px rgba(0,0,0,0.2);
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+    .contenedor-principal {
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    .foto {
+        width: 100%;
+        max-width: 300px;
+    }
+    
+    .menu a {
+        display: block;
+        margin: 10px auto;
+        max-width: 200px;
+    }
+}
